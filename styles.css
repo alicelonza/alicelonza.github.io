@@ -348,6 +348,25 @@ main {
   margin-top: 1em;
 }
 
+/* bullet lists inside cards (experience and thesis) */
+.card__description ul {
+  list-style-type: disc;
+  padding-left: 1.2em;
+  margin-top: 0.4em;
+}
+
+.card__description li {
+  margin-bottom: 0.5em;
+}
+
+.card__description li::marker {
+  color: var(--clr-primary);
+}
+
+.card__description p + p {
+  margin-top: 0.6em;
+}
+
 .project {
   text-align: left;
 }
@@ -384,6 +403,55 @@ main {
 .language__list li {
   margin-bottom: 0.8em;
 }
+
+/*========
+  thesis
+========*/
+
+.thesis__title {
+  font-style: italic;
+  margin: 0.8em 0 0;
+}
+
+.thesis__stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1em;
+  margin-bottom: 1.4em;
+}
+
+.thesis__stat {
+  border-left: 3px solid var(--clr-primary);
+  padding-left: 0.8em;
+}
+
+.thesis__stat strong {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--clr-primary);
+}
+
+.thesis__stat span {
+  display: block;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  margin-top: 0.2em;
+}
+
+.thesis__label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--clr-primary);
+  margin: 1.4em 0 0.3em;
+}
+
+/*=========
+  contact
+=========*/
 
 .contact {
   flex-direction: column;
@@ -508,5 +576,9 @@ main {
 
   .scroll-container {
     display: none;
+  }
+
+  .thesis__stats {
+    grid-template-columns: 1fr 1fr;
   }
 }
